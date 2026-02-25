@@ -1,0 +1,23 @@
+# Cloudflare DNS list for zapret
+1.1.1.1
+1.0.0.1
+cloudflare-dns.com
+one.one.one.one
+dns.cloudflare.com
+2606:4700:4700::1111
+2606:4700:4700::1001
+104.16.0.0/12
+172.64.0.0/13
+
+# Google
+8.8.8.8
+8.8.4.4
+142.250.0.0/15
+
+# Discord
+162.159.128.0/17
+
+# AWS/VRChat
+3.80.0.0/12
+34.192.0.0/10
+52.0.0.0/8
